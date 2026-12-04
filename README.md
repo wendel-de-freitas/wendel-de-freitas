@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Wendel de Freitas. A marketer who ships. E-commerce Director, growth, UX, built with Claude." width="100%">
+<img src="assets/banner-wf.png" alt="Wendel de Freitas. A marketer who ships. E-commerce Director, growth, UX, built with Claude." width="100%">
 
 ### E-commerce Director and growth marketer in Miami
 
